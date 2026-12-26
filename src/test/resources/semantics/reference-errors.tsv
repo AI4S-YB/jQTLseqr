@@ -1,0 +1,4 @@
+"case"	"message"
+"auto-depth-na"	"NA/NaN argument"
+"auto-depth-fractional"	"missing values and NaN's not allowed if 'na.rm' is FALSE"
+"single-depth-multiple-intervals"	"'names' attribute [2] must be the same length as the vector [1]"

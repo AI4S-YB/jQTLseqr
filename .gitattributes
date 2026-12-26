@@ -1,0 +1,50 @@
+# Default: text is stored and checked out as LF on every platform, independent of
+# core.autocrlf. The qualified sources are LF, so a fresh checkout reproduces them
+# byte for byte; paths whose recorded bytes are not LF are pinned with -text below.
+* text=auto eol=lf
+*.sh text eol=lf
+*.R text eol=lf
+*.py text eol=lf
+# binary assets are never line-ending converted
+*.gz binary
+*.bin binary
+*.rds binary
+*.png binary
+*.svg binary
+# consumed by grep / read line-wise by the pipeline (CRLF would hide every entry)
+verify/corpus/collation-residual.txt text eol=lf
+src/test/resources/naturalorder/* text eol=lf
+# oracle assets: verify/baseline/manifest.json hashes their bytes, so every checkout must carry the same bytes
+verify/corpus/*.txt text eol=lf
+verify/baseline/*.tsv text eol=lf
+verify/baseline/*.json text eol=lf
+src/test/resources/*.csv text eol=lf
+src/test/resources/*.hex text eol=lf
+src/test/resources/*.txt text eol=lf
+src/test/resources/*.vcf text eol=lf
+# launchers: the sh launcher runs under an empty PATH (absolute shebang), so no CRLF
+qtlseq text eol=lf
+examples/*.table text eol=lf
+# the packaged Windows launcher is recorded and smoke-tested with LF: keep its bytes
+qtlseq.cmd text eol=lf
+# Nested oracle/evidence files are byte contracts, not platform-native text.
+src/test/resources/semantics/** text eol=lf
+src/test/resources/semantics/*.gz binary
+verify/corpus/*.json text eol=lf
+src/test/resources/raw-character/** text eol=lf
+# a later rule wins over the ** text rule above: the gzip oracles are binary
+src/test/resources/raw-character/*.gz binary
+src/test/resources/csv-writer/** -text
+src/test/resources/numeric-boundaries/** text eol=lf
+src/test/resources/qtlseq-only/** text eol=lf
+verify/dependencies/*.json text eol=lf
+# archived upstream patch scripts are recorded with CRLF: keep their bytes
+verify/archive/r/*.py -text
+# evidence directories are byte contracts (logs and historical captures may be CRLF or
+# mixed): store and check out exactly the recorded bytes so their sha256sums keep verifying
+verify/campaign/** -text
+verify/bench/results/** -text
+verify/release/** -text
+# Preserve the exact upstream license bytes used by the dependency inventory.
+docs/ICU-LICENSE -text
+docs/plot-review/** -text

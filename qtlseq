@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+jar="$root/target/qtlseq.jar"
+if [ ! -f "$jar" ]; then
+    printf '%s\n' 'Missing target/qtlseq.jar. Build with JDK 11 and mvn package.' >&2
+    exit 1
+fi
+java=java
+if [ -n "${JAVA_HOME:-}" ]; then java="$JAVA_HOME/bin/java"; fi
+exec "$java" -XX:TieredStopAtLevel=1 -jar "$jar" "$@"

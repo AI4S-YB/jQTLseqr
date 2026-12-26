@@ -1,0 +1,12 @@
+R	R version 4.1.2 (2021-11-01)
+QTLseqr	0.7.5.2
+LC_COLLATE	C.UTF-8
+seed	7
+replications	1000
+windowSize	1000000
+popStruc	F2
+bulkSize	30
+filter	0.3
+intervals	95,99
+pipeline	importFromGATK -> filterSNPs -> runQTLseqAnalysis -> getQTLTable(method=QTLseq)
+input_md5	61be9203aac51b22a807a9267440b67f

@@ -1,0 +1,12 @@
+{
+  "schema": "qtlseq-rformat-oracle/1",
+  "reference": "R 4.1.2; Ubuntu 22.04 x86_64; glibc 2.35; C.UTF-8",
+  "mode": "as.character numeric scalars",
+  "input_source": "verify/corpus/rformat_big_write.txt",
+  "input_source_sha256": "f44455ef009830a0ceba99e9ba9072c532ffbd3d0bb8c4bb7079212cc59d771e",
+  "binary_input_encoding": "exact hexadecimal binary64; no decimal parser rounding",
+  "generator": "verify/sh/rformat_baseline.py + verify/r/gen_rformat_baseline.R",
+  "cases": 561913,
+  "uncompressed_sha256": "c9d8bf2974444b5a0dc10e77f7cbe880896d4b5971b37aea9b8484bb541b2d6c",
+  "sha256": "3d8c8d3ae0a71f39a4af6ee136bd7fccd82b79ec38fa57ef9facf22d190d934e"
+}

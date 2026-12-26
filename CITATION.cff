@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+type: software
+repository-code: "https://github.com/AI4S-YB/jQTLseqr"
+title: "jQTLseqr: Java implementation of QTLseqr 0.7.5.2"
+version: "0.7.5.2-java.1"
+authors:
+  - name: "qtlseq-java contributors"
+license: GPL-3.0-only
+message: >-
+  Please cite the software version used, Mansfeld and Grumet (QTLseqr),
+  and the corresponding QTL-seq and/or G-prime method paper below.
+  For local builds, also record the source revision and the JAR SHA-256.
+references:
+  - type: article
+    title: "QTLseqr: An R Package for Bulk Segregant Analysis with Next-Generation Sequencing"
+    authors:
+      - family-names: Mansfeld
+        given-names: Ben Nathan
+      - family-names: Grumet
+        given-names: Rebecca
+    journal: The Plant Genome
+    year: 2018
+    doi: 10.3835/plantgenome2018.01.0006
+  - type: article
+    title: "QTL-seq: rapid mapping of quantitative trait loci in rice by whole genome resequencing of DNA from two bulked populations"
+    authors:
+      - family-names: Takagi
+        given-names: H.
+      - family-names: Abe
+        given-names: A.
+      - family-names: Yoshida
+        given-names: K.
+      - family-names: Kosugi
+        given-names: S.
+      - family-names: Natsume
+        given-names: S.
+      - family-names: Mitsuoka
+        given-names: C.
+      - family-names: Uemura
+        given-names: A.
+      - family-names: Utsushi
+        given-names: H.
+      - family-names: Tamiru
+        given-names: M.
+      - family-names: Takuno
+        given-names: S.
+      - family-names: Innan
+        given-names: H.
+      - family-names: Cano
+        given-names: L. M.
+      - family-names: Kamoun
+        given-names: S.
+      - family-names: Terauchi
+        given-names: R.
+    journal: The Plant Journal
+    year: 2013
+    doi: 10.1111/tpj.12105
+  - type: article
+    title: The Statistics of Bulk Segregant Analysis Using Next Generation Sequencing
+    authors:
+      - family-names: Magwene
+        given-names: P. M.
+      - family-names: Willis
+        given-names: J. H.
+      - family-names: Kelly
+        given-names: J. K.
+    journal: PLOS Computational Biology
+    year: 2011
+    doi: 10.1371/journal.pcbi.1002255

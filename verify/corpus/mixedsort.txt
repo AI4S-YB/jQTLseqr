@@ -1,0 +1,33 @@
+0	Chr1
+1	Chr2
+2	Chr10
+3	Chr3
+4	scaffold_1
+5	scaffold_20
+6	scaffold_3
+7	chrX
+8	chr2
+9	ChrM
+10	1
+11	2
+12	10
+13	Chr1_alt
+14	contig.100
+15	contig.9
+ORDER
+10
+11
+12
+0
+13
+1
+8
+3
+2
+9
+7
+14
+15
+4
+6
+5

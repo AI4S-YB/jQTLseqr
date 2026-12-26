@@ -1,0 +1,29 @@
+key	value
+schema	numeric-boundaries/1
+R	R version 4.1.2 (2021-11-01)
+platform	x86_64-pc-linux-gnu
+locale	LC_CTYPE=C.UTF-8;LC_NUMERIC=C;LC_TIME=C.UTF-8;LC_COLLATE=C.UTF-8;LC_MONETARY=C.UTF-8;LC_MESSAGES=C.UTF-8;LC_PAPER=C.UTF-8;LC_NAME=C;LC_ADDRESS=C;LC_TELEPHONE=C;LC_MEASUREMENT=C.UTF-8;LC_IDENTIFICATION=C
+QTLseqr	0.7.5.2
+locfit	1.5.9.4
+upstream_commit	5e761379a805b65038c415c8d3ce7aa61abe89dc
+generator_sha256	a4a2813d8f2612eee1ca8748413703468ee11ea694c6c2d510e2f7b12f82497d
+libR_sha256	6ce7c7ac4d13c8674a098c5f14ba5791c2b8b73c730d89dcdda1fa793cb7987f
+QTLseqr_rdb_sha256	ed436061e6492422ebf9a03ffdb169877f04cc0d57ea728e8d004738abca36f9
+locfit_rdb_sha256	60d0ebcb3efc463b8d34b209857ae2270ea7e676fa5c2aa7c19ff8ecf90a37bf
+locfit_so_sha256	9627deef0952b71901a77a31faaf7d2b76d5a540d6d8575bdb37d0f880504f58
+fit_reference	actual QTLseqr:::tricubeStat and independent locfit::predict; six original-order raw-bit predictions
+count_reference	declarative (lower,upper] counts + terminal extra; never calls vanilla countSNPs_cpp
+count_profile	legacy-tail-extra
+count_vanilla_UB_byte_pass_claim	none
+count_cases	13
+rng_kinds	Mersenne-Twister/Inversion/Rejection
+rng_merged_kinds	10403
+rng_import_cursors	0..624; 0 normalizes to 624 as R FixupSeeds; 625 rejected as uninitialized sentinel
+rng_invalid_state	null/wrong length/unsupported kinds/out-of-range cursor/all-zero payload rejected before mutation
+rng_payload	signed raw 32-bit words; -2147483648 in payload is not a missing-value rejection
+rng_cases	12
+rng_draws_per_case	64
+rng_source_reference	R-4.1.2/src/main/RNG.c:31-33,54-57,218-228,404-426,643-705
+rng_source_reviewed_sha256	8c0452d9a7447ad820721b5f1b2a5118eebbf16d34e6a9d4fca9fdbcad5d3e22
+rng_source_url	https://github.com/wch/r-source/blob/tags/R-4-1-2/src/main/RNG.c
+legacy_state_payload_sha256	12f2513a87f8d0a357545cd9b03139e850e348fe81d6b3293405d5e9f5a30920

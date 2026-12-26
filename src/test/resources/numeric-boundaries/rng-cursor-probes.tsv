@@ -1,0 +1,6 @@
+input_cursor	after_cursor	draws_hex	java_disposition
+0	4	0x1.fa5251cap-1,0x1.974a9588p-2,0x1.d9e5eap-4,0x1.1db0ca6p-4	accept-normalize-to-624
+1	5	0x1.3486256cp-2,0x1.1528c6eap-1,0x1.52ed41bp-2,0x1.b2af36cp-5	accept-initialized
+623	3	0x1.8e8daf18p-2,0x1.fa5251cap-1,0x1.974a9588p-2,0x1.d9e5eap-4	accept-initialized
+624	4	0x1.fa5251cap-1,0x1.974a9588p-2,0x1.d9e5eap-4,0x1.1db0ca6p-4	accept-initialized
+625	4	0x1.55cc9586p-1,0x1.79f11f68p-2,0x1.731d0242p-1,0x1.6021e64ep-1	reject-uninitialized-sentinel

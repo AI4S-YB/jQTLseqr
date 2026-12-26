@@ -1,0 +1,5 @@
+# Source and redistribution
+
+This repository is a source distribution. It contains no Java runtime image or precompiled release JAR. Build with JDK 11 and `mvn package` from the repository root. The [POM](../pom.xml) pins ICU4J 70.1 and checks its SHA-256. The resulting `target/qtlseq.jar` includes ICU4J, its license and the Java application. See [reproduction instructions](validation.md), [LICENSE](../LICENSE), [ICU-LICENSE](ICU-LICENSE), [third-party notices](../THIRD-PARTY-NOTICES.md) and the [SBOM](../SBOM.md).
+
+When redistributing a binary, preserve the applicable notices and provide corresponding source under the applicable licenses. This includes any modifications and the build inputs required for that binary. A JDK used as a compiler is not automatically redistributable. If you package a runtime image, check the exact distribution's terms and provide its notices and corresponding source where required. This repository does not make a written source offer on behalf of any organization.

@@ -1,0 +1,5 @@
+"CHROM","POS","REF","ALT","备注","AD_REF.LOW","AD_ALT.LOW","DP.LOW","GQ.LOW","SNPindex.LOW","AD_REF.HIGH","AD_ALT.HIGH","DP.HIGH","GQ.HIGH","SNPindex.HIGH","REF_FRQ","deltaSNP"
+"中文Chr1",100,"A","G","第一行
+第二行	带引号""",6,4,10,60,0.4,5,5,10,50,0.5,0.55,0.1
+"éChr2",200,"A","G","café",4,6,10,60,0.6,7,3,10,50,0.3,0.55,-0.3
+"ΩChr10",300,"A","G","末尾",8,2,10,60,0.2,2,8,10,50,0.8,0.5,0.6

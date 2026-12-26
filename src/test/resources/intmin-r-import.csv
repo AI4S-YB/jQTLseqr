@@ -1,0 +1,2 @@
+"CHROM","POS","REF","ALT","AD_REF.LOW","AD_ALT.LOW","DP.LOW","GQ.LOW","SNPindex.LOW","AD_REF.HIGH","AD_ALT.HIGH","DP.HIGH","GQ.HIGH","SNPindex.HIGH","REF_FRQ","deltaSNP"
+"chr1",NA,"A","G",5,5,10,50,0.5,5,5,10,50,0.5,0.5,0

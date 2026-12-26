@@ -1,0 +1,6 @@
+R	4.1.2
+LC_CTYPE	C.UTF-8
+generator	verify/r/gen_csv_writer_repros.R
+call	write.csv(row.names=FALSE,fileEncoding=UTF-8)
+rows	3
+columns	3
